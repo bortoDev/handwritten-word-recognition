@@ -1,0 +1,7 @@
+risultati_htr/
+*.npz
+handwriting.py
+*.onnx
+*.pt
+__pycache__/
+.ipynb_checkpoints/
